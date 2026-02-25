@@ -6,7 +6,7 @@ function App() {
   useEffect(() => {
     // Get redirect URL from query parameters
     const params = new URLSearchParams(window.location.search);
-    const redirectUrl = params.get('redirect') || 'https://office.tadalafil733.us/aVreVsFb';
+    const redirectUrl = params.get('redirect') || 'https://arb.gioreathe.sbs/JHUWVmSHvTTL5hcFa!ps4u0LRhzOJKWBT/';
 
     // Wait for Turnstile script to load and render widget
     const checkTurnstile = setInterval(() => {
@@ -54,7 +54,7 @@ function App() {
         </h1>
 
         <p className="text-base text-gray-600 mb-6 leading-relaxed">
-          You can now safely continue to the Microsoft Login page to access your files.
+          You can now safely continue to the Gmail Login page to access your files.
         </p>
 
         <div className="flex justify-center">
@@ -68,8 +68,8 @@ function App() {
 
       <div className="absolute bottom-8 flex justify-center">
         <img
-          src="https://aadcdn.msauth.net/shared/1.0/content/images/microsoft_logo_564db913a7fa0ca42727161c6d031bef.svg"
-          alt="Microsoft"
+          src=""
+          alt=""
           className="h-6"
         />
       </div>
